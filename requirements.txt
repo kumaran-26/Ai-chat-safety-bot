@@ -1,0 +1,10 @@
+streamlit>=1.20
+transformers>=4.30
+torch>=1.13   # choose the correct torch build for your CPU/GPU setup
+fastapi
+uvicorn[standard]
+scikit-learn
+joblib
+pandas
+numpy
+scipy
